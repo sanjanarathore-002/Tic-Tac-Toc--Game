@@ -1,0 +1,22 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+#main{
+    margin: 40px;
+    /* background-color: red; */
+}
+
+input{
+    width: 400px;
+    padding: 12px 0px 12px 0px;
+    text-align: center;
+
+}
+
+button{
+    width: 250px;
+    padding: 10px ;
+}
